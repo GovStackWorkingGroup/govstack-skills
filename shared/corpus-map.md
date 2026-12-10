@@ -16,6 +16,7 @@ published URL when the claim concerns released content rather than work in progr
 | WG governance, publication tracks, namespaces | `govstack-process/chapters/` | `GovStackWorkingGroup/meta-specification` |
 | BB spec template, reference template | `bb-template/` | — |
 | transition trackng, normalization checklists | `transition-bb-specs` | — |
+| Adapter specification (draft; input to `adapter-generator`) | `bb-adapter/` | `GovStackWorkingGroup/bb-adapter` |
 | Published specs | — | https://specs.govstack.global/ |
 
 ## The GovSpecs 2.0 split
